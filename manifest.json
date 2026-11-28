@@ -1,8 +1,8 @@
 {
- "version": "2026.11.27.2",
+ "version": "2026.11.28",
  "client": "1.119.0",
  "format": 4,
- "template": 8,
+ "template": 9,
  "sources": [
   "https://raw.githubusercontent.com/EnderWolf50/maalc-resource"
  ],
@@ -5319,6 +5319,14 @@
    "size": 4547,
    "sha256": "87a6224408aa39aa2f87acf2d06d399d2a14e6a25cbaef33fa5c995944892e30"
   },
+  "image/Navigation/BackArrowLux.png": {
+   "size": 3103,
+   "sha256": "60b36f4970dad7413abfd82ea62ce5b3dfc54bf4f8909fdb2e0486708c980106"
+  },
+  "image/Navigation/BackArrowPass.png": {
+   "size": 3697,
+   "sha256": "56f410dee710d814ef0bd565b546634541cd5227ab922c2b3f93169c3455b580"
+  },
   "image/Navigation/HomeReached.png": {
    "size": 7790,
    "sha256": "de7e972f2dede16c36b3af49a8e5288d8a542dece41342b153e036992a15c197"
@@ -5456,8 +5464,8 @@
    "sha256": "8dee1bb6a2f28beb063eddca7e10af6a2378d9f774152576de0d74fdc2e1e6ed"
   },
   "pipeline/navigation.json": {
-   "size": 13365,
-   "sha256": "c61b692266a4feb160ad00ae50db04ea24875618a0c88ccedc07a6db9b372c91"
+   "size": 15722,
+   "sha256": "15cc57392ba9c27b4dbc50a9fc599068e9c85129c79c8d92cea99feca8bc6a30"
   },
   "pipeline/pass_missions.json": {
    "size": 7611,
