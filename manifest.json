@@ -1,8 +1,8 @@
 {
- "version": "2026.11.28",
+ "version": "2026.11.29",
  "client": "1.119.0",
  "format": 4,
- "template": 9,
+ "template": 10,
  "sources": [
   "https://raw.githubusercontent.com/EnderWolf50/maalc-resource"
  ],
@@ -5452,8 +5452,8 @@
    "sha256": "b468dfc397d4c2bea0ec59ad4b3dc612e4b1f3237d65cd49a337a28e0adc6655"
   },
   "pipeline/mail.json": {
-   "size": 4888,
-   "sha256": "b07150e4d9d2d9ad59a5b5d31d728d859b0cea45904d4331b3905f80d54b9c18"
+   "size": 5157,
+   "sha256": "83e5e21eaefb5313b642e5e77224cd8c5a972ddd95b67fcc33fb14589878715d"
   },
   "pipeline/map.json": {
    "size": 6803,
@@ -5464,8 +5464,8 @@
    "sha256": "8dee1bb6a2f28beb063eddca7e10af6a2378d9f774152576de0d74fdc2e1e6ed"
   },
   "pipeline/navigation.json": {
-   "size": 15722,
-   "sha256": "15cc57392ba9c27b4dbc50a9fc599068e9c85129c79c8d92cea99feca8bc6a30"
+   "size": 17483,
+   "sha256": "66eee3bf2c2f7f75fedcd506d575075583370c98e8715dfb6e12faec4a3a58ea"
   },
   "pipeline/pass_missions.json": {
    "size": 7611,
