@@ -1,5 +1,5 @@
 {
- "version": "2026.11.29.2",
+ "version": "2026.12.14",
  "client": "1.119.0",
  "format": 4,
  "template": 10,
@@ -5472,8 +5472,8 @@
    "sha256": "7a88fb1e3e53e4cd0bfebef60d3ee556e201be1b7d8633e8fe3d3d1a2507cc69"
   },
   "pipeline/popups.json": {
-   "size": 24657,
-   "sha256": "2163913de990c517b3d18923a97a32f1b76740dae7f3ed036bca10d8af6dcc62"
+   "size": 26285,
+   "sha256": "7a8beaffee01f6e23ac0701b6567ffd668889a16bb71342bc8e031343d2550b9"
   },
   "pipeline/recovery.json": {
    "size": 5191,
