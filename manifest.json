@@ -1,6 +1,6 @@
 {
- "version": "2026.12.14",
- "client": "1.119.0",
+ "version": "2026.12.19",
+ "client": "1.121.1",
  "format": 4,
  "template": 10,
  "sources": [
@@ -14,6 +14,10 @@
   "data/buf_icons/Agility.webp": {
    "size": 832,
    "sha256": "39a91748df9769cd90afd5dc96bf7f7286917b419c15b52a0d7fe4965c61a41d"
+  },
+  "data/buf_icons/AlriuneGift.webp": {
+   "size": 1348,
+   "sha256": "537ed6b83d2ff3ea9c65d74499c13113d57dede3360dd207d10e899a92977586"
   },
   "data/buf_icons/Assemble.webp": {
    "size": 1188,
@@ -46,6 +50,10 @@
   "data/buf_icons/Binding.webp": {
    "size": 900,
    "sha256": "e748385700a4d1098e287a85cd7efff8f22c272040fb2acc6118f5bef5e9e949"
+  },
+  "data/buf_icons/BlackTearsAlly.webp": {
+   "size": 1368,
+   "sha256": "17cccf9875ca152290ae5c37b4330f911b6674657249321c412e55df5516b7ff"
   },
   "data/buf_icons/BlessingOfIndexPrescriptAlly.webp": {
    "size": 1212,
@@ -87,6 +95,10 @@
    "size": 1284,
    "sha256": "24a5b02ca14547e5482dcdc6d0cbef496dea611875dec05d09a4c2eb4757da7b"
   },
+  "data/buf_icons/BreakthroughHorse.webp": {
+   "size": 1188,
+   "sha256": "f521775808c4ba67b5e41dce4698fef6a04355c6145a8c8619c747aadc21b022"
+  },
   "data/buf_icons/Breath.webp": {
    "size": 1266,
    "sha256": "8cd665fc549d11216592ce2a9cad41328455e8fecea5bfccd8bfe76c84453eaa"
@@ -102,6 +114,10 @@
   "data/buf_icons/BurstAgility.webp": {
    "size": 1352,
    "sha256": "817af3caab34594239b8f350e4a214b203c1fd92c8d67d07dc95658cccec1719"
+  },
+  "data/buf_icons/BurstPoison.webp": {
+   "size": 1308,
+   "sha256": "84400665e68fcb5aae42f9941ed2eddc12d9ded8d373bc43cfbbe96ccdd02aa9"
   },
   "data/buf_icons/Charge.webp": {
    "size": 1362,
@@ -171,6 +187,10 @@
    "size": 1358,
    "sha256": "d4ba21cbf52bed80f3e341825b30f2493f359f0d6f2332617771e3b39c68a15c"
   },
+  "data/buf_icons/DrunkAwakeningAlly.webp": {
+   "size": 1320,
+   "sha256": "451d6342008f6cbd74fb07c3cc6a5a702bd7ef5a6e0ad707a01a07b71b3776c9"
+  },
   "data/buf_icons/EmbeddedSpearhead.webp": {
    "size": 1036,
    "sha256": "ff4f665842dc222e716ee99fa29a365755c2be5da83f4961d3f16ae3f04bf138"
@@ -218,6 +238,14 @@
   "data/buf_icons/GreatAesthetics.webp": {
    "size": 1232,
    "sha256": "5b10afc2bf0a623494756d8723c7171fef442faaad49d54c02648908928405e7"
+  },
+  "data/buf_icons/HeishouComboCount.webp": {
+   "size": 1320,
+   "sha256": "70b7e2d1ffe928d10637d8401fdf3c901e4a679566d95b95f9315f489eebe9a7"
+  },
+  "data/buf_icons/HeishouSynergy.webp": {
+   "size": 1114,
+   "sha256": "5172ef75fb0a1f99f525d40e3f556031bfaf6a669bd67c3e6e96825109347ef6"
   },
   "data/buf_icons/HighVoltageExoshell.webp": {
    "size": 1252,
@@ -363,6 +391,10 @@
    "size": 1346,
    "sha256": "5637d0920eec85480f37791e10c5437cf88ea9de21be5dc3d86c637b610d9d6a"
   },
+  "data/buf_icons/RailWayTwoGift.webp": {
+   "size": 1392,
+   "sha256": "3ad3733435ef40982593e7c5853e8bce36142885bc2fc6e8fd453a7328a5ae63"
+  },
   "data/buf_icons/RedButterfly.webp": {
    "size": 1164,
    "sha256": "a12493674ee9538dc9e51153f3488a9cadbbe7a05fb439563aad248503be1eb6"
@@ -415,6 +447,10 @@
    "size": 1124,
    "sha256": "c79b3990d1abf41184550f3dc805a6b97fb595a53378f30fc224fefc4a527a47"
   },
+  "data/buf_icons/SipOfAlcoholJin.webp": {
+   "size": 1278,
+   "sha256": "6da21afc90c78bfc49c17752a99907e699af92c49846f6464837cf558346b1f7"
+  },
   "data/buf_icons/SkillPowerUp.webp": {
    "size": 1226,
    "sha256": "ea7b6fdb129e48ebbb13f56e6ce9abbb44dc07ce3f75050ed86769b77b2659f2"
@@ -431,9 +467,17 @@
    "size": 1024,
    "sha256": "a28f872936353d5ea701765804a42f177fbf8c0357e7af976f6d1fd2023190a5"
   },
+  "data/buf_icons/SnakeStance.webp": {
+   "size": 1110,
+   "sha256": "31d5b3ea238b404f65e3494421366a15d859d03a9f4fe7993ee032291ad58411"
+  },
   "data/buf_icons/SoundOfStorm.webp": {
    "size": 1110,
    "sha256": "b1181230eb8a3ad5f2ceb88e02841d0500bc6dd01a09552cf2228a9dfdc18730"
+  },
+  "data/buf_icons/StartXichun.webp": {
+   "size": 1312,
+   "sha256": "fcd7b91ed6402dab5983c72229736e33e9cc38f38069f05ae81861d4823c20c7"
   },
   "data/buf_icons/SuperCoin.webp": {
    "size": 1018,
@@ -543,9 +587,21 @@
    "size": 1156,
    "sha256": "a917e742e3d42955709d6370314fef1c71a63297f8e2a050d2c84e93497dba5b"
   },
+  "data/buf_icons/WaitingXichun.webp": {
+   "size": 1160,
+   "sha256": "870f784411922971dff1292e33cd582fa0a38fa59267eb8be2336f069ba3f350"
+  },
   "data/buf_icons/WaveSinking.webp": {
    "size": 1280,
    "sha256": "796f6074976a85cdfa6a8f02b2d20ae318d74476a25849ec1b3481a0ddf78e19"
+  },
+  "data/buf_icons/YesDragonGift.webp": {
+   "size": 1122,
+   "sha256": "cd4c35f6e3895db7c3ec573accb69c83056eedd82ab145dbc409afb88f638c2a"
+  },
+  "data/buf_icons/YesDragonHostility.webp": {
+   "size": 1412,
+   "sha256": "bf706962a3cf318107201cd1c89f25946def775c383fcf8eaa5553358b14181f"
   },
   "data/buf_icons/Zazen.webp": {
    "size": 1122,
@@ -553,23 +609,23 @@
   },
   "data/client.json": {
    "size": 22,
-   "sha256": "b937c05e968be49f1dfb1673f16d1684a20a4bc75f6ea2d343a2568ac1268430"
+   "sha256": "1d9495ced320b3b10f2ea5f4f55791b511dd108306097d28e3402cc6a58400f3"
   },
   "data/event_table.json": {
-   "size": 112803,
-   "sha256": "7a417e2249851852a6f7cd5e43033bf8a2285cee8bbadf591f2b16c47530e191"
+   "size": 115636,
+   "sha256": "cb1fdffbcd1944ded5f6ce361f79a554ade5862def217a0c7e002079b76747b1"
   },
   "data/event_text.json": {
-   "size": 386791,
-   "sha256": "8c0e3727be4ebe1741551f4499bd45b080b842d327be5c5300131ace86b5bd36"
+   "size": 399846,
+   "sha256": "29425d285b1c27f548b09bf8e9b70540e3e13661cbfb4076c2a34372b0492247"
   },
   "data/events.yaml": {
    "size": 411,
    "sha256": "dad17ba1bfdd374a5f9f5f6cd7032a9e5dbd658a8ec528bcf62a17a6a2a4af4c"
   },
   "data/gift_effects.json": {
-   "size": 576103,
-   "sha256": "fad26723b2a677d788be63d22f83ade587afcc3718c9e6f9f7b90d76192563b5"
+   "size": 595991,
+   "sha256": "e3c8645b31732cac7db7377da85df755136a82a482fd3cc6a57ff7636e70f879"
   },
   "data/gift_icons/9001.webp": {
    "size": 4880,
@@ -1771,6 +1827,50 @@
    "size": 2004,
    "sha256": "fa216381629e81391df6fa599850039a110ef723594c927b3bdb09d3cd8a081a"
   },
+  "data/gift_icons/9303.webp": {
+   "size": 3440,
+   "sha256": "100d0c6238553b66494227bf4f8b8e75ae9c0d5e546635817edd2bdf11e9aafa"
+  },
+  "data/gift_icons/9304.webp": {
+   "size": 3044,
+   "sha256": "0abe0740b3b59221d6cd6cb34211d4ea4f433f06137d95c1d307cfc6d85b629a"
+  },
+  "data/gift_icons/9305.webp": {
+   "size": 1968,
+   "sha256": "e7e2b2d9b0e4a25c0553b98460e14b03faf7a103809786d857d4a4abf09a522a"
+  },
+  "data/gift_icons/9306.webp": {
+   "size": 4262,
+   "sha256": "7122f1d26e7c8d938998fc8a4c7d310c0815eb337170f736c829f7568aa77a2b"
+  },
+  "data/gift_icons/9307.webp": {
+   "size": 4574,
+   "sha256": "3d1ea6d561db49f05968617d2eed4d086e0ff6ee79e9e3d2d796589cb8a3953d"
+  },
+  "data/gift_icons/9308.webp": {
+   "size": 3318,
+   "sha256": "328669ef475ac80fefe9b48c5666d3fb0dd5ee45201ba006d28ead1885da4aa5"
+  },
+  "data/gift_icons/9309.webp": {
+   "size": 4014,
+   "sha256": "ef243048298bb889dccbd15401553d2fd7bb4dd8006c71ec3c7fa70e8c7f3845"
+  },
+  "data/gift_icons/9310.webp": {
+   "size": 2784,
+   "sha256": "c36a1720dc2b849f590a5545c3e299e9038f93ad6321299cdb89dd27d8df81c5"
+  },
+  "data/gift_icons/9311.webp": {
+   "size": 2610,
+   "sha256": "775183c8cf4947029fbf8cb522fdd97541108d08aa621fbff98a2016b5bd2480"
+  },
+  "data/gift_icons/9312.webp": {
+   "size": 2074,
+   "sha256": "f0507c84d43048956584f187d62d99b656d5976520d366a30de0d373afcd761e"
+  },
+  "data/gift_icons/9313.webp": {
+   "size": 2806,
+   "sha256": "6659f119f3a7a8bd937d08b3ae9a3158c5149dedd321bf65ba4b8999ad3331ea"
+  },
   "data/gift_icons/9403.webp": {
    "size": 2940,
    "sha256": "cd03e80209e1ab87b0f152deaf70fb521487a12be9fe5a3fc1848aedbfea4b49"
@@ -2472,12 +2572,12 @@
    "sha256": "8fda4e4f22cab969ef39ebf69580bc9cda8a1374ef76fe2803b7ed43180966b7"
   },
   "data/gift_icons/index.json": {
-   "size": 10453,
-   "sha256": "bcb0b6cbf2771fcddffa9f48779a2ac8d1ab5b87bf7a320c3441de037bc4d6e1"
+   "size": 10695,
+   "sha256": "e1da24d1fe69c8bb85199f77e33d5675e48fed3e43fb994a6ca4a97c9b1e3fc4"
   },
   "data/gift_lists.yaml": {
-   "size": 5323,
-   "sha256": "bc8d0e98d2fc4884897ba385deb096964c7802c0deef4f0543195d50569c5d19"
+   "size": 5389,
+   "sha256": "eebd0c5c1055e808ff2b83aeb2a6c0e8fcc91bd880d6e6d4c897f36bdd001671"
   },
   "data/gift_plates/AMBER.webp": {
    "size": 5824,
@@ -2512,20 +2612,20 @@
    "sha256": "15c24def4cde4deab3ee1a0b71d3796b3ffea044bcb3af9c133403d0c9fa330e"
   },
   "data/gift_recipes.json": {
-   "size": 34690,
-   "sha256": "f686b04f0d04ae863c4475373db3719090fa826198fb99ffd5d808c0a77c3810"
+   "size": 35688,
+   "sha256": "dd237d2bf0aa6e04816bdd3299730c135dd8852afd6388f112ef9bf58d5a915c"
   },
   "data/gift_search.json": {
-   "size": 34596,
-   "sha256": "3bde93592ac0c0f71668d13dd1807d70cae3ae4c0e0e287e14300ce26cab84de"
+   "size": 35201,
+   "sha256": "8673283e3309d714c17eb66b77cdcd3137c1ef739f99a14779557b8eac04c10b"
   },
   "data/gift_slot/plate.png": {
    "size": 20117,
    "sha256": "03a548f2e4d6a0aa1f015abef15447c5082e57bc11694798c8b988b182ac396e"
   },
   "data/gift_text.json": {
-   "size": 795909,
-   "sha256": "c0ef13dfa1793810914345ea7517bb3396c913aee6966d52f7ae1b683ceef1f0"
+   "size": 823799,
+   "sha256": "5dbe1fecf47bc6208c6be8b50d2ede81af1395b7e49579311d235a9375ffc1b3"
   },
   "data/grace_card/button-lit.webp": {
    "size": 2916,
@@ -2609,7 +2709,7 @@
   },
   "data/graces.json": {
    "size": 25115,
-   "sha256": "39d10dae20d75b5e8f8c56c3d3214c893549e1a0ca9be7496cbee6d84501e808"
+   "sha256": "9e5d94d187425619dce7cb98a27bc8398cb186ffb7073b6f91c0ad52f1992108"
   },
   "data/keyword_icons/Bleed.webp": {
    "size": 2630,
@@ -2995,6 +3095,10 @@
    "size": 14986,
    "sha256": "df3aafb8a4e38c60a8cd5a837045d23f6bb757700cc47c6375f064e9c62b9f9b"
   },
+  "data/theme_pack_covers/1130.webp": {
+   "size": 14892,
+   "sha256": "6625faba6d6e0d3f49c6bdf1b254164fd87cf08248571f21da031115ba33d33e"
+  },
   "data/theme_pack_covers/1201.webp": {
    "size": 16554,
    "sha256": "99efdfed6ccb50ad03a1b3c17b62311711f81f29958d42dc892eb504eb6fb26d"
@@ -3239,33 +3343,53 @@
    "size": 16850,
    "sha256": "2cacba4a1d86a8ccecd36dfc57c1e21561b1c8f9357c7694ee3312489734b312"
   },
+  "data/theme_pack_covers/1525.webp": {
+   "size": 18576,
+   "sha256": "1d78bb51f58ab03d2a9280c76a42118dfdce953f0f7832d48656a9e192c158cb"
+  },
+  "data/theme_pack_covers/1526.webp": {
+   "size": 17122,
+   "sha256": "dc2ae7a9615a959e77ca3f681cf4e26f8ff976b9151ab7a98733c1138ff8ca07"
+  },
+  "data/theme_pack_covers/1527.webp": {
+   "size": 17898,
+   "sha256": "085aa243a47832f781713bf88c9e6aff0691d658ca4b351e394348bcc4fa7e4f"
+  },
+  "data/theme_pack_covers/1528.webp": {
+   "size": 19004,
+   "sha256": "a7ead75c20dcf56047414d8cfbc30e24ca6ff1c6865fd5523d2c3fe845542ad5"
+  },
+  "data/theme_pack_covers/1529.webp": {
+   "size": 14618,
+   "sha256": "bab0f584f5f4c6de48569e9e2d0fca82016d4c65fb79949ddf58c82f9dac94c9"
+  },
   "data/theme_pack_covers/3001.webp": {
    "size": 15782,
    "sha256": "a7e5d69068bf2da25f6f28f3d6d04c98a05cee9c37f891b6f74515fc13eeae94"
   },
   "data/theme_pack_covers/index.json": {
-   "size": 4374,
-   "sha256": "47eac7c0969deac28fc520e99ec02929fb328d90c3f6ef55574a6b301d40846b"
+   "size": 4616,
+   "sha256": "88388d9019e0cebcd6b9b3a56e1cd1e50d20541d4a2c009ef57ce822c6853b63"
   },
   "data/theme_pack_names.json": {
-   "size": 8942,
-   "sha256": "0a72db1cfbc4000dd5da0c6836b6d45e772503f40fd909bb24472cc569751f66"
+   "size": 9381,
+   "sha256": "d9c2fa89b9db88037c8a9336ba92183b0cb3b68ccabed5ed72af7a1097882054"
   },
   "data/theme_pack_signatures.json": {
-   "size": 130940,
-   "sha256": "7a3cdabf48a42021174367e0cb8d129ee44e501368f4f07ccd073382f5a4e98a"
+   "size": 137458,
+   "sha256": "f77a81293487f6741dffc96ec9a7b88212dc678e664f02c86acae696948c28af"
   },
   "data/theme_packs.yaml": {
-   "size": 17866,
-   "sha256": "9483f9084982d5d4b394a991e3db4eabcdbb69f897baccd8634071a09d9c3e20"
+   "size": 18677,
+   "sha256": "3e1f7500c3d56addcfb88a8b41141d1a67fa3c2b238b096ca5fc773d141aa264"
   },
   "data/trial_text.json": {
    "size": 34728,
-   "sha256": "52705c804ec2d05034d527a3d346c2633a50d2b6110a26a0e8c379950d70e08b"
+   "sha256": "16fd6a9adeb5f0b3ad761657f946eb34c634341264a3d346b725aa3b48f190ed"
   },
   "data/trials.yaml": {
    "size": 12168,
-   "sha256": "40669af11dead0591c034459d20fd7bd51c4452f8fac61297b78a39b7d58f271"
+   "sha256": "0bcd3882db5d2c92af5f6c6d2e0c3c5961f03f5bf8265603aca52f96250a9f1a"
   },
   "image/Assemble/EnkephalinWindow.png": {
    "size": 7349,
@@ -3650,6 +3774,26 @@
   "image/GiftRecipe/9301.png": {
    "size": 4289,
    "sha256": "04dad766fa44917527d0998354a8a24503b058decfc213e664b36cd9bee66730"
+  },
+  "image/GiftRecipe/9303.png": {
+   "size": 3433,
+   "sha256": "7b29932810a1b52ffed2faeeb285603ce866651d5e41e70e071e5673ae56af16"
+  },
+  "image/GiftRecipe/9304.png": {
+   "size": 2663,
+   "sha256": "5c85be280a8014be1c81fa2aced52c51edec9f3e2bda3773f658988b6327af2c"
+  },
+  "image/GiftRecipe/9305.png": {
+   "size": 2565,
+   "sha256": "7397cffff445cd82dee28dba790454704c9cb982def26734b58ba4342b7725ab"
+  },
+  "image/GiftRecipe/9306.png": {
+   "size": 3415,
+   "sha256": "dfb50b39ab1d722948dd0be1949d0c002132aae328bbd47fd753974786b94d82"
+  },
+  "image/GiftRecipe/9307.png": {
+   "size": 5086,
+   "sha256": "0ea51e1ff7812cd0bef2d30eb4a0e9ecc4fdeb8062ad4ee3585d84a56982878a"
   },
   "image/GiftRecipe/9410.png": {
    "size": 3599,
@@ -4718,6 +4862,30 @@
   "image/GiftSearch/9302.png": {
    "size": 1797,
    "sha256": "13b0463f84367bed4b00a41c88492f62d1e64bc5f0ed76f3cfab8bc5dbcebd63"
+  },
+  "image/GiftSearch/9308.png": {
+   "size": 3491,
+   "sha256": "522d1c48a3ac67ca12b79e04f877e146e3282ebbe11e5872e5e4961b31beac51"
+  },
+  "image/GiftSearch/9309.png": {
+   "size": 4560,
+   "sha256": "ef224a2a11339e003674ec3c221ec0f09ed5d63cffe50305c8c490bfe6ae5c6b"
+  },
+  "image/GiftSearch/9310.png": {
+   "size": 2933,
+   "sha256": "0b7b8737a924784f02e3e2d50dd21a5dff1ba737c6c31ec85070720b6727424b"
+  },
+  "image/GiftSearch/9311.png": {
+   "size": 3091,
+   "sha256": "bf9656a2c02f3da80414bc0a3da12bdcc0db12fe65db44139c3deab9c52a4256"
+  },
+  "image/GiftSearch/9312.png": {
+   "size": 2362,
+   "sha256": "e91de3600fc675368360e356b7d3f3dc1eea939da17203c22608f14258f599a3"
+  },
+  "image/GiftSearch/9313.png": {
+   "size": 2839,
+   "sha256": "edd646093f528b48475f114a7035d157371c0c1c152f2176544bcff1a8f04cdf"
   },
   "image/GiftSearch/9403.png": {
    "size": 2404,
